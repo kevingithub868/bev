@@ -1,0 +1,95 @@
+{
+  "default_prob_sensitivity": 2,
+  "default_prob_bias": 1,
+  "default_prob_kernel_size": 3,
+  "probabilistic_morphology_sequence": [
+    {
+      "type": "dilate",
+      "rounds": 1,
+      "kernel_size": 9,
+      "sensitivity": 1,
+      "bias": 0.1,
+      "activation": "x_cubed"
+    },
+    {
+      "type": "erode",
+      "rounds": 3,
+      "kernel_size": 3,
+      "sensitivity": 4,
+      "bias": 0.2,
+      "activation": "x_cubed"
+    },
+    {
+      "type": "dilate",
+      "rounds": 5,
+      "kernel_size": 7,
+      "sensitivity": 3,
+      "bias": 1,
+      "activation": "x_cubed"
+    },
+    {
+      "type": "erode",
+      "rounds": 3,
+      "kernel_size": 3,
+      "sensitivity": 4,
+      "bias": 0.2,
+      "activation": "x_cubed"
+    },
+    {
+      "type": "dilate",
+      "rounds": 5,
+      "kernel_size": 7,
+      "sensitivity": 3,
+      "bias": 1,
+      "activation": "x_cubed"
+    },
+    {
+      "type": "erode",
+      "rounds": 3,
+      "kernel_size": 3,
+      "sensitivity": 4,
+      "bias": 0.2,
+      "activation": "x_cubed"
+    },
+    {
+      "type": "dilate",
+      "rounds": 5,
+      "kernel_size": 7,
+      "sensitivity": 3,
+      "bias": 1,
+      "activation": "x_cubed"
+    },
+    {
+      "type": "erode",
+      "rounds": 3,
+      "kernel_size": 3,
+      "sensitivity": 4,
+      "bias": 0.2,
+      "activation": "x_cubed"
+    },
+    {
+      "type": "dilate",
+      "rounds": 5,
+      "kernel_size": 7,
+      "sensitivity": 3,
+      "bias": 1,
+      "activation": "x_cubed"
+    },
+    {
+      "type": "erode",
+      "rounds": 3,
+      "kernel_size": 3,
+      "sensitivity": 4,
+      "bias": 0.2,
+      "activation": "x_cubed"
+    },
+    {
+      "type": "dilate",
+      "rounds": 5,
+      "kernel_size": 7,
+      "sensitivity": 3,
+      "bias": 1,
+      "activation": "x_cubed"
+    }
+  ]
+}
